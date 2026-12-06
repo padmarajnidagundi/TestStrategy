@@ -59,6 +59,37 @@ Based on the thesis document (`PD_Nidagundi_FINAL_A4.pdf`) and the public page i
 - Risk and quality metrics for release decisions
 - Continuous discover-specify-execute-improve workflow
 - Supporting thesis document
+- Copilot QA skills and a QA Manager agent for test strategy creation
+
+## Copilot QA Skills and Agent
+
+The repository includes reusable GitHub Copilot resources for test strategy work:
+
+- `.github/skills/qa-test-strategy/SKILL.md` — a QA Manager skill for converting product context, risks, and release goals into an evidence-based test strategy.
+- `.github/skills/qa-automation-engineer/SKILL.md` — a QA Automation Engineer skill for turning strategy priorities into maintainable automated tests, CI quality gates, and failure diagnostics.
+- `.github/agents/qa-manager.agent.md` — an agent persona that leads the strategy workshop and coordinates the QA Manager and QA Automation Engineer perspectives.
+
+### How a QA Manager uses them
+
+In Copilot Chat or an agent-aware coding environment, select or ask for the `qa-manager` agent. Give it:
+
+- the feature or product change
+- users and critical journeys
+- architecture and integrations, including MCP tools or external APIs
+- delivery and regulatory constraints
+- expected quality metrics and release date
+
+The agent uses the test-strategy skill to produce a risk-based Lean Canvas, scope and out-of-scope decisions, test scenarios, data and environment requirements, ownership, quality gates, and a continuous improvement plan. It then uses the QA automation engineer skill to identify which priorities belong in unit, contract, integration, end-to-end, evaluation, or production-monitoring suites and to specify CI evidence and exit criteria.
+
+Example request:
+
+```text
+Use the qa-manager agent to create a test strategy for our updated MCP support
+agent. Cover tool failures, policy drift, sensitive data, and rollback. Include
+owner assignments, quality gates, automation priorities, and the sprint plan.
+```
+
+The QA Manager should review and approve the agent's assumptions and risk ranking before the QA Automation Engineer implements or updates executable coverage.
 
 ## Project Files
 
