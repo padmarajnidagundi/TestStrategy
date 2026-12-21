@@ -2,6 +2,8 @@
 
 A public-facing Lean Canvas test strategy for AI agents and MCP-enabled systems.
 
+[![Animation: the nine Lean Canvas blocks fill in, then the Discover, Specify, Generate, Execute, Improve loop runs](assets/test-strategy-animation.svg)](https://padmarajnidagundi.github.io/TestStrategy/)
+
 ## Live Demo
 
 - https://padmarajnidagundi.github.io/TestStrategy/
@@ -95,6 +97,7 @@ The QA Manager should review and approve the agent's assumptions and risk rankin
 
 - `index.html` — public AI Agent test strategy Lean Canvas
 - `README.md` — project overview and usage information
+- `assets/test-strategy-animation.svg` — animated overview shown at the top of this README
 - `PD_Nidagundi_FINAL_A4.pdf` — supporting project document
 
 ## Local Preview
@@ -118,3 +121,47 @@ http://localhost:8000
 ## Notes
 
 The project is intentionally kept simple and easy to navigate, with the public site centered around the dashboard concept and core project information.
+
+## FAQ
+
+### What is a Lean Canvas test strategy?
+
+It is a test strategy on one page. Nine blocks cover the main quality risks, who relies on the results, how you will test, which metrics matter, and what it costs. The team updates the page every sprint or release.
+
+### How is testing an AI agent different from testing regular software?
+
+The same input can produce different outputs, and an agent can call tools that fail, time out, or return bad data. The strategy here combines repeatable checks, such as MCP and API contract tests, with scored evaluations, guardrail tests, and drift monitoring.
+
+### Do I need to install anything?
+
+No. Open the [live demo](https://padmarajnidagundi.github.io/TestStrategy/), or open `index.html` in a browser. There is no build step.
+
+### How do I adapt the canvas to my own project?
+
+Fork the repository and edit the text of the nine blocks in `index.html`. The [QA/Test Engineer steps](#qatest-engineer-steps-lean-canvas-for-test-strategy-in-the-ai-agentic-era) explain what belongs in each block.
+
+### Do I need GitHub Copilot?
+
+Only for the `qa-manager` agent and the two QA skills in `.github/`. The canvas and the case studies work without it.
+
+### Where does the method come from?
+
+It is based on Padmaraj Nidagundi's doctoral thesis on using Lean Canvas in software testing, included here as [`PD_Nidagundi_FINAL_A4.pdf`](PD_Nidagundi_FINAL_A4.pdf).
+
+## Questions?
+
+If you have any questions:
+
+- 💬 Ask in a [GitHub issue](https://github.com/padmarajnidagundi/TestStrategy/issues/new)
+- 🐛 Report bugs via [GitHub Issues](https://github.com/padmarajnidagundi/TestStrategy/issues)
+- 📧 Email: padmaraj dot nidagundi at gmail.com
+
+**Response time:** Typically 24-48 hours.
+
+---
+
+### First-Time Contributors Welcome! 👋👋👋👋👋👋
+
+New to open source? No problem! Look for issues tagged [`good first issue`](https://github.com/padmarajnidagundi/TestStrategy/labels/good%20first%20issue) or [`help wanted`](https://github.com/padmarajnidagundi/TestStrategy/labels/help%20wanted). We provide mentorship and guidance to help you succeed.
+
+**Thank you for making software testing better for everyone!** 🚀
