@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Test Strategy Lean Canvas, animated</title>
+<desc id="desc">The nine Lean Canvas blocks fill in one by one, then the continuous loop runs: Discover, Specify, Generate, Execute, Improve.</desc>
+<style>
+  text{font-family:"Segoe UI",Arial,Helvetica,sans-serif;fill:#172033}
+  .title{font-size:27px;font-weight:700}.sub{font-size:14px;fill:#5e6b82}
+  .h{font-size:14px;font-weight:700;fill:#163e9d}.t{font-size:13.5px}
+  .slot{fill:none;stroke:#b4c3da;stroke-dasharray:4 4}.card{fill:#fff;stroke:#cbd5e1}.dot{fill:#2459d3}
+  .line{stroke:#b4c3da;stroke-width:2}.step{fill:#fff;stroke:#cbd5e1}.on{fill:#2459d3}
+  .n0{fill:#dfeaff}.n1{fill:#fff}.n0t,.n1t{font-size:13px;font-weight:700;fill:#163e9d}
+  .st0,.st1{font-size:14.5px;font-weight:600}.st1{fill:#fff}
+  .a{animation-duration:15s;animation-iteration-count:infinite;animation-timing-function:ease-out}
+  @keyframes b0{0%,2.0%{opacity:0;transform:translateY(8px)}5.3%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b0{animation-name:b0}
+  @keyframes b1{0%,6.3%{opacity:0;transform:translateY(8px)}9.7%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b1{animation-name:b1}
+  @keyframes b2{0%,10.7%{opacity:0;transform:translateY(8px)}14.0%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b2{animation-name:b2}
+  @keyframes b3{0%,15.0%{opacity:0;transform:translateY(8px)}18.3%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b3{animation-name:b3}
+  @keyframes b4{0%,19.3%{opacity:0;transform:translateY(8px)}22.7%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b4{animation-name:b4}
+  @keyframes b5{0%,23.7%{opacity:0;transform:translateY(8px)}27.0%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b5{animation-name:b5}
+  @keyframes b6{0%,28.0%{opacity:0;transform:translateY(8px)}31.3%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b6{animation-name:b6}
+  @keyframes b7{0%,32.3%{opacity:0;transform:translateY(8px)}35.7%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b7{animation-name:b7}
+  @keyframes b8{0%,36.7%{opacity:0;transform:translateY(8px)}40.0%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}.b8{animation-name:b8}
+  @keyframes s0{0%,45.3%{opacity:0}47.7%,94%{opacity:1}98%,100%{opacity:0}}.s0{animation-name:s0}
+  @keyframes s1{0%,52.0%{opacity:0}54.3%,94%{opacity:1}98%,100%{opacity:0}}.s1{animation-name:s1}
+  @keyframes s2{0%,58.7%{opacity:0}61.0%,94%{opacity:1}98%,100%{opacity:0}}.s2{animation-name:s2}
+  @keyframes s3{0%,65.3%{opacity:0}67.7%,94%{opacity:1}98%,100%{opacity:0}}.s3{animation-name:s3}
+  @keyframes s4{0%,72.0%{opacity:0}74.3%,94%{opacity:1}98%,100%{opacity:0}}.s4{animation-name:s4}
+  @media (prefers-reduced-motion:reduce){.a{animation:none}}
+</style>
+<rect x=".5" y=".5" width="959" height="525" rx="14" fill="#eef4ff" stroke="#cbd5e1"/>
+<text class="title" x="24" y="46">AI Agent Test Strategy</text>
+<text class="sub" x="24" y="70">One Lean Canvas, from quality risks to release confidence</text>
+<rect class="slot" x="24.0" y="92" width="174.4" height="118" rx="10"/>
+<g class="a b0"><rect class="card" x="24.0" y="92" width="174.4" height="118" rx="10"/><circle class="dot" cx="40.0" cy="114" r="4"/><text class="h" x="51.0" y="119">Problem</text><text class="t" x="36.0" y="142">Unpredictable agents,</text><text class="t" x="36.0" y="162">risky tool calls,</text><text class="t" x="36.0" y="182">safety gaps</text></g>
+<rect class="slot" x="24.0" y="220" width="174.4" height="118" rx="10"/>
+<g class="a b1"><rect class="card" x="24.0" y="220" width="174.4" height="118" rx="10"/><circle class="dot" cx="40.0" cy="242" r="4"/><text class="h" x="51.0" y="247">Customer Segments</text><text class="t" x="36.0" y="270">QA leads, AI engineers,</text><text class="t" x="36.0" y="290">release managers</text></g>
+<rect class="slot" x="392.8" y="92" width="174.4" height="246" rx="10"/>
+<g class="a b2"><rect class="card" x="392.8" y="92" width="174.4" height="246" rx="10"/><circle class="dot" cx="408.8" cy="114" r="4"/><text class="h" x="419.8" y="119">Unique Value</text><text class="h" x="419.8" y="137">Proposition</text><text class="t" x="404.8" y="160">Release with visible,</text><text class="t" x="404.8" y="185">measurable confidence,</text><text class="t" x="404.8" y="210">not blind trust in</text><text class="t" x="404.8" y="235">model outputs</text></g>
+<rect class="slot" x="208.4" y="92" width="174.4" height="118" rx="10"/>
+<g class="a b3"><rect class="card" x="208.4" y="92" width="174.4" height="118" rx="10"/><circle class="dot" cx="224.4" cy="114" r="4"/><text class="h" x="235.4" y="119">Solution</text><text class="t" x="220.4" y="142">Scenario suites,</text><text class="t" x="220.4" y="162">MCP contract tests,</text><text class="t" x="220.4" y="182">evaluation datasets</text></g>
+<rect class="slot" x="208.4" y="220" width="174.4" height="118" rx="10"/>
+<g class="a b4"><rect class="card" x="208.4" y="220" width="174.4" height="118" rx="10"/><circle class="dot" cx="224.4" cy="242" r="4"/><text class="h" x="235.4" y="247">Key Metrics</text><text class="t" x="220.4" y="270">Pass rate, escapes,</text><text class="t" x="220.4" y="290">risk coverage,</text><text class="t" x="220.4" y="310">rollback success</text></g>
+<rect class="slot" x="761.6" y="92" width="174.4" height="246" rx="10"/>
+<g class="a b5"><rect class="card" x="761.6" y="92" width="174.4" height="246" rx="10"/><circle class="dot" cx="777.6" cy="114" r="4"/><text class="h" x="788.6" y="119">Channels</text><text class="t" x="773.6" y="142">Design workshops</text><text class="t" x="773.6" y="167">CI/CD quality gates</text><text class="t" x="773.6" y="192">Release reviews</text><text class="t" x="773.6" y="217">Incident reviews</text></g>
+<rect class="slot" x="577.2" y="92" width="174.4" height="246" rx="10"/>
+<g class="a b6"><rect class="card" x="577.2" y="92" width="174.4" height="246" rx="10"/><circle class="dot" cx="593.2" cy="114" r="4"/><text class="h" x="604.2" y="119">Unfair Advantage</text><text class="t" x="589.2" y="142">Reusable templates</text><text class="t" x="589.2" y="167">Traceable evidence</text><text class="t" x="589.2" y="192">Domain risk patterns</text><text class="t" x="589.2" y="217">Learning from incidents</text></g>
+<rect class="slot" x="24.0" y="348" width="451.0" height="66" rx="10"/>
+<g class="a b7"><rect class="card" x="24.0" y="348" width="451.0" height="66" rx="10"/><circle class="dot" cx="40.0" cy="370" r="4"/><text class="h" x="51.0" y="375">Cost Structure</text><text class="t" x="36.0" y="398">Datasets, environments, automation, human review</text></g>
+<rect class="slot" x="485.0" y="348" width="451.0" height="66" rx="10"/>
+<g class="a b8"><rect class="card" x="485.0" y="348" width="451.0" height="66" rx="10"/><circle class="dot" cx="501.0" cy="370" r="4"/><text class="h" x="512.0" y="375">Revenue Streams / Impact</text><text class="t" x="497.0" y="398">Fewer incidents, faster safe releases, more trust</text></g>
+<text class="h" x="24" y="448">Continuous Test Strategy Loop</text>
+<path class="line" d="M111.2 482H848.8"/>
+<rect class="step" x="24.0" y="462" width="174.4" height="40" rx="20"/><circle cx="48.0" cy="482" r="11" class="n0"/><text x="48.0" y="486.5" text-anchor="middle" class="n0t">1</text><text x="68.0" y="487" class="st0">Discover</text>
+<g class="a s0"><rect class="on" x="24.0" y="462" width="174.4" height="40" rx="20"/><circle cx="48.0" cy="482" r="11" class="n1"/><text x="48.0" y="486.5" text-anchor="middle" class="n1t">1</text><text x="68.0" y="487" class="st1">Discover</text></g>
+<rect class="step" x="208.4" y="462" width="174.4" height="40" rx="20"/><circle cx="232.4" cy="482" r="11" class="n0"/><text x="232.4" y="486.5" text-anchor="middle" class="n0t">2</text><text x="252.4" y="487" class="st0">Specify</text>
+<g class="a s1"><rect class="on" x="208.4" y="462" width="174.4" height="40" rx="20"/><circle cx="232.4" cy="482" r="11" class="n1"/><text x="232.4" y="486.5" text-anchor="middle" class="n1t">2</text><text x="252.4" y="487" class="st1">Specify</text></g>
+<rect class="step" x="392.8" y="462" width="174.4" height="40" rx="20"/><circle cx="416.8" cy="482" r="11" class="n0"/><text x="416.8" y="486.5" text-anchor="middle" class="n0t">3</text><text x="436.8" y="487" class="st0">Generate</text>
+<g class="a s2"><rect class="on" x="392.8" y="462" width="174.4" height="40" rx="20"/><circle cx="416.8" cy="482" r="11" class="n1"/><text x="416.8" y="486.5" text-anchor="middle" class="n1t">3</text><text x="436.8" y="487" class="st1">Generate</text></g>
+<rect class="step" x="577.2" y="462" width="174.4" height="40" rx="20"/><circle cx="601.2" cy="482" r="11" class="n0"/><text x="601.2" y="486.5" text-anchor="middle" class="n0t">4</text><text x="621.2" y="487" class="st0">Execute</text>
+<g class="a s3"><rect class="on" x="577.2" y="462" width="174.4" height="40" rx="20"/><circle cx="601.2" cy="482" r="11" class="n1"/><text x="601.2" y="486.5" text-anchor="middle" class="n1t">4</text><text x="621.2" y="487" class="st1">Execute</text></g>
+<rect class="step" x="761.6" y="462" width="174.4" height="40" rx="20"/><circle cx="785.6" cy="482" r="11" class="n0"/><text x="785.6" y="486.5" text-anchor="middle" class="n0t">5</text><text x="805.6" y="487" class="st0">Improve</text>
+<g class="a s4"><rect class="on" x="761.6" y="462" width="174.4" height="40" rx="20"/><circle cx="785.6" cy="482" r="11" class="n1"/><text x="785.6" y="486.5" text-anchor="middle" class="n1t">5</text><text x="805.6" y="487" class="st1">Improve</text></g>
+</svg>
