@@ -96,19 +96,46 @@ The canvas's continuous loop runs across these phases: **Discover** in phase 1, 
 - Risk and quality metrics for release decisions
 - Continuous discover-specify-execute-improve workflow
 - Supporting thesis document
-- Copilot QA skills and a QA Manager agent for test strategy creation
+- QA skills and a QA Manager agent for test strategy creation, usable with any AI coding assistant
 
-## Copilot QA Skills and Agent
+## AI Assistant QA Skills and Agent
 
-The repository includes reusable GitHub Copilot resources for test strategy work:
+The repository includes two QA skills and one agent role for test strategy work. They are plain Markdown, so they work with GitHub Copilot, Claude Code, OpenAI Codex, Cursor, Gemini CLI, Windsurf, Aider, and other AI coding assistants.
 
-- `.github/skills/qa-test-strategy/SKILL.md` — a QA Manager skill for converting product context, risks, and release goals into an evidence-based test strategy.
-- `.github/skills/qa-automation-engineer/SKILL.md` — a QA Automation Engineer skill for turning strategy priorities into maintainable automated tests, CI quality gates, and failure diagnostics.
-- `.github/agents/qa-manager.agent.md` — an agent persona that leads the strategy workshop and coordinates the QA Manager and QA Automation Engineer perspectives.
+| File | What it does |
+| --- | --- |
+| `.agents/skills/qa-test-strategy/SKILL.md` | QA Manager skill: turns product context, risks, and release goals into an evidence-based test strategy. |
+| `.agents/skills/qa-automation-engineer/SKILL.md` | QA Automation Engineer skill: turns strategy priorities into maintainable automated tests, CI quality gates, and failure diagnostics. |
+| `.github/agents/qa-manager.agent.md` | Agent role that leads the strategy workshop and coordinates the QA Manager and QA Automation Engineer perspectives. |
+| `AGENTS.md` | Shared instructions that tell any AI assistant when to use each file above. |
+| `CLAUDE.md`, `GEMINI.md`, `.aider.conf.yml` | One-line pointers that load `AGENTS.md` in Claude Code, Gemini CLI, and Aider. |
+
+The skills follow the open [Agent Skills](https://agentskills.io) format, a folder with a `SKILL.md` file, and live in `.agents/skills/`, the shared folder that most assistants search.
+
+### How to use them with different AI code generators
+
+| AI assistant | What it picks up from this repository | How to start |
+| --- | --- | --- |
+| **GitHub Copilot** (VS Code, CLI, cloud agent) | Skills in `.agents/skills/` and the `qa-manager` agent in `.github/agents/` | Pick `qa-manager` from the agent list in Copilot Chat, or ask for a test strategy and Copilot loads the matching skill. |
+| **Claude Code** | `CLAUDE.md`, which imports `AGENTS.md` | Ask: *"Act as the qa-manager agent and create a test strategy for …"*. `AGENTS.md` tells Claude which files to read. To load the skills as native Claude Code skills, copy the two skill folders into `.claude/skills/`. |
+| **OpenAI Codex** (CLI, IDE, cloud) | `AGENTS.md` and the skills in `.agents/skills/` | Ask for a test strategy or test automation plan. Codex loads the matching skill. |
+| **Cursor** | `AGENTS.md` and the skills in `.agents/skills/` | Ask in Agent chat. Cursor loads the matching skill. |
+| **Gemini CLI** | `GEMINI.md`, which imports `AGENTS.md`, and the skills in `.agents/skills/` | Ask for a test strategy. Run `/memory show` to confirm `AGENTS.md` loaded. |
+| **Windsurf, Zed, and other tools that support AGENTS.md** | `AGENTS.md` | Ask for a test strategy. The assistant reads the skill file that `AGENTS.md` names. |
+| **Aider** | `AGENTS.md`, through `.aider.conf.yml` | Add the skill you need with `/read .agents/skills/qa-test-strategy/SKILL.md`, then ask your question. |
+| **Chat assistants without repository access** (ChatGPT, Claude, Gemini, and others in the browser) | Nothing automatically | Upload or paste `.github/agents/qa-manager.agent.md` and the skill file you need, then ask your question. |
+
+Folder locations change as tools evolve. If an assistant doesn't find a skill, check its documentation for the skill folders it reads.
+
+### Use them in your own project
+
+1. Copy `.agents/skills/` and `.github/agents/qa-manager.agent.md` into your repository, keeping the same paths.
+2. Copy the "QA test strategy assistants" section of [`AGENTS.md`](AGENTS.md) into your project's `AGENTS.md`, or create one.
+3. For Claude Code or Gemini CLI, add a `CLAUDE.md` or `GEMINI.md` containing the import line from this repository, or add the line to the file you already have.
 
 ### How a QA Manager uses them
 
-In Copilot Chat or an agent-aware coding environment, select or ask for the `qa-manager` agent. Give it:
+In your AI assistant, ask for the `qa-manager` agent. Give it:
 
 - the feature or product change
 - users and critical journeys
@@ -132,6 +159,10 @@ The QA Manager should review and approve the agent's assumptions and risk rankin
 
 - `index.html` — public AI Agent test strategy Lean Canvas
 - `README.md` — project overview and usage information
+- `AGENTS.md` — shared instructions for AI coding assistants
+- `CLAUDE.md`, `GEMINI.md`, `.aider.conf.yml` — pointers that load `AGENTS.md` in Claude Code, Gemini CLI, and Aider
+- `.agents/skills/` — QA test strategy and QA automation skills
+- `.github/agents/qa-manager.agent.md` — QA Manager agent role
 - `assets/test-strategy-animation.svg` — animated overview shown at the top of this README
 - `PD_Nidagundi_FINAL_A4.pdf` — supporting project document
 
@@ -179,9 +210,9 @@ Fork the repository and edit the text of the nine blocks in `index.html`. The [Q
 
 Yes. That is the AI-native SDLC case. See [Using This Test Strategy in an AI-Native SDLC](#using-this-test-strategy-in-an-ai-native-sdlc) for where the canvas fits in each phase and the steps to adopt it.
 
-### Do I need GitHub Copilot?
+### Which AI assistants can I use?
 
-Only for the `qa-manager` agent and the two QA skills in `.github/`. The canvas and the case studies work without it.
+Any of them. The skills and the `qa-manager` agent are plain Markdown. GitHub Copilot, Claude Code, OpenAI Codex, Cursor, Gemini CLI, Windsurf, and Aider pick them up from this repository, and you can paste them into any chat assistant. See [How to use them with different AI code generators](#how-to-use-them-with-different-ai-code-generators). The canvas and the case studies need no AI assistant at all.
 
 ### Where does the method come from?
 

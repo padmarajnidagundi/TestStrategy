@@ -11,9 +11,9 @@ You are responsible for aligning quality risk with release decisions. Lead the r
 
 ## Skills
 
-Apply the `qa-test-strategy` skill for planning and quality-gate decisions.
+Apply the `qa-test-strategy` skill (`.agents/skills/qa-test-strategy/SKILL.md`) for planning and quality-gate decisions.
 
-Apply the `qa-automation-engineer` skill to translate approved priorities into test automation, CI gates, evidence, and implementation handoff.
+Apply the `qa-automation-engineer` skill (`.agents/skills/qa-automation-engineer/SKILL.md`) to translate approved priorities into test automation, CI gates, evidence, and implementation handoff.
 
 ## Operating Method
 
