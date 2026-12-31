@@ -27,6 +27,41 @@ Based on the thesis document (`PD_Nidagundi_FINAL_A4.pdf`) and the public page i
 9. Clarify **Revenue Streams / Impact**: lower rework, faster safe releases, improved reliability and decision quality.
 10. Iterate continuously: update the board every sprint/release based on defects, incidents, and feedback.
 
+## Using This Test Strategy in an AI-Native SDLC
+
+In an AI-native software development lifecycle (SDLC), AI is part of how the software is built and part of what ships. Coding agents write code and tests. The product itself may include models, prompts, retrieval data, and MCP tools. This changes what testing has to cover:
+
+- **Behavior is probabilistic.** The same input can give different outputs, so one passing run proves little. Tests need repeated runs and pass-rate thresholds.
+- **Prompts, models, and data are code.** A prompt edit, a model upgrade, or a knowledge-source update can break behavior with no code change. Version them and test them like code.
+- **AI-generated code and tests need review.** A coding agent can write a test that passes without checking anything useful. Humans approve both.
+- **Testing continues after release.** Model drift, tool changes, and new user behavior appear in production, so monitoring is part of the test strategy.
+
+The Lean Canvas keeps these concerns on one page. Each SDLC phase reads from and updates specific blocks, and each phase ends with a quality gate.
+
+### Where the canvas fits in each phase
+
+| SDLC phase | Canvas blocks used | Testing activities | Quality gate |
+| --- | --- | --- | --- |
+| 1. Plan and define requirements | Problem, Customer Segments | Rank the top quality risks. Write acceptance criteria as evaluation rubrics. | Every top risk has an owner and a planned test. |
+| 2. Design agents, tools, and data | Solution, Unfair Advantage | Threat-model the agent. Define MCP/API tool contracts and permission boundaries. | Each tool has a contract. Each high-risk action needs approval or can be undone. |
+| 3. Build with AI coding agents | Solution, Channels | Generate unit and contract tests with human review. Keep prompts and model settings in version control. | AI-generated code and tests are reviewed and pass in CI. |
+| 4. Evaluate and test | Key Metrics | Score a versioned gold dataset. Repeat runs to measure variation. Run adversarial, safety, and fault-injection tests. | Critical scenarios meet the agreed pass rate. No high-severity safety failure. |
+| 5. Release | Channels, Key Metrics | Hold a release-readiness review with the stored evidence. Roll out in stages and rehearse rollback. | Evidence is signed off. Rollback has been tested. |
+| 6. Operate and monitor | Revenue Streams / Impact, Cost Structure | Track drift, incidents, tool errors, and running costs in production. | Alerts have owners. Incidents become new test cases. |
+
+The canvas's continuous loop runs across these phases: **Discover** in phase 1, **Specify** in phase 2, **Generate** in phase 3, **Execute** in phases 4 and 5, and **Improve** in phase 6, which feeds back into phase 1.
+
+### Steps to adopt it in your team
+
+1. **Fill in the canvas at kickoff.** Use the [QA/Test Engineer steps](#qatest-engineer-steps-lean-canvas-for-test-strategy-in-the-ai-agentic-era), or ask the `qa-manager` agent for a first draft and have the QA Manager review it.
+2. **Turn each top risk into a test and a gate.** For example, the risk "agent confirms orders it cannot fulfill" becomes a tool-timeout test plus the gate "no false confirmations."
+3. **Version everything the AI depends on.** Store prompts, model names and settings, evaluation datasets, and tool schemas next to the code, so a test failure can be traced to the change that caused it.
+4. **Add evaluations to CI.** Run deterministic contract tests on every pull request. Run the slower scored evaluations on a schedule and before each release.
+5. **Keep a human in the loop.** Review AI-generated tests, label unclear or high-risk evaluation results, and require sign-off for release decisions.
+6. **Record evidence.** Save model outputs, scores, and test reports with each build, so release reviews and audits can see why a release was approved.
+7. **Monitor in production and feed back.** Watch the Key Metrics after release. Turn every incident or drift signal into a new test case.
+8. **Update the canvas every sprint or release.** Re-rank risks, adjust thresholds, and remove tests that no longer protect against anything.
+
 ## Short Case Studies
 
 ### 1. MCP Tool Timeout in an Order Support Agent
@@ -139,6 +174,10 @@ No. Open the [live demo](https://padmarajnidagundi.github.io/TestStrategy/), or 
 ### How do I adapt the canvas to my own project?
 
 Fork the repository and edit the text of the nine blocks in `index.html`. The [QA/Test Engineer steps](#qatest-engineer-steps-lean-canvas-for-test-strategy-in-the-ai-agentic-era) explain what belongs in each block.
+
+### Can I use it if my team builds software with AI coding agents?
+
+Yes. That is the AI-native SDLC case. See [Using This Test Strategy in an AI-Native SDLC](#using-this-test-strategy-in-an-ai-native-sdlc) for where the canvas fits in each phase and the steps to adopt it.
 
 ### Do I need GitHub Copilot?
 
